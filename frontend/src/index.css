@@ -1,0 +1,15 @@
+:root {
+  --font-sans: "Be Vietnam Pro", Arial, sans-serif;
+  --font-serif: "Lora", "Times New Roman", serif;
+  font-family: var(--font-sans);
+}
+* { box-sizing: border-box }
+body { margin: 0; background: #fcfaf6; color: #203c32; font: 16px/1.5 var(--font-sans) }
+a, button { color: inherit; text-decoration: none; cursor: pointer }
+button, input, select, textarea { font: inherit }
+button { border: none; background: none; padding: 0 }
+button:disabled { cursor: not-allowed; color: #777c76 }
+:focus-visible { outline: 3px solid #bc733e; outline-offset: 3px }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-serif) }
+h1 { font-weight: 500; font-size: clamp(42px, 4vw, 60px); line-height: 1.15; margin: 0; letter-spacing: -.04em }
+p { color: #606c64; margin: 10px 0 30px }

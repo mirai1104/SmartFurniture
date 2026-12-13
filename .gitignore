@@ -1,0 +1,16 @@
+# Secrets & local env
+.env
+*.local
+
+# Backend (Java / Maven)
+backend/target/
+backend/.env
+backend/logs/
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# Tài liệu thiết kế
+/thiết kế cấu trúc phần mềm/

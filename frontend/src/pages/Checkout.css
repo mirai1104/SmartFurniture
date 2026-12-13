@@ -1,0 +1,23 @@
+.purchase .primary.add-cart { background: transparent; color: #234e40; border: 1px solid currentColor }
+.purchase .primary.add-cart:hover { background: #e7eee8 }
+.product-purchase .direct-order { width: 100%; min-height: 52px }
+.checkout, .checkout-result { margin: 28px auto; width: min(100%, 1060px) }
+.checkout { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 32px 6%; padding: 0 }
+.checkout h1, .checkout-result h1 { grid-column: 1 / -1; font-size: clamp(30px, 4vw, 42px) }
+.checkout fieldset { margin: 0; padding: 0; border: none; min-width: 0 }
+.checkout h2, .checkout legend { font: 600 23px var(--font-serif); margin: 0; padding: 0 }
+.checkout label + h2 { margin-top: 32px }
+.checkout input, .checkout select { margin-top: 7px; font-weight: 400 }
+.checkout select { width: 100%; padding: 12px; border-radius: 9px; background: white; color: inherit; border: 1px solid #cad4cc }
+.checkout .invoice { background: #eaf0eb; padding: clamp(18px, 3vw, 34px); border-radius: 16px; overflow-wrap: anywhere }
+.order-line { display: flex; gap: 16px; margin: 22px 0; align-items: center; font-size: 14px }
+.order-line img { width: 28%; aspect-ratio: 1; object-fit: cover; border-radius: 8px }
+.order-line b { font-size: 17px }
+.order-back { text-decoration: underline; text-underline-offset: 3px; margin-top: 8px }
+.bill { display: flex; justify-content: space-between; gap: 12px; margin-top: 16px; font-variant-numeric: tabular-nums }
+.bill span { text-align: right }
+strong.bill { border-top: 1px dashed #8fa69a; padding-top: 18px; font-size: 18px }
+.checkout [role=alert] { color: #972e1a }
+@media (max-width: 800px) {
+  .checkout { grid-template-columns: 1fr }
+}

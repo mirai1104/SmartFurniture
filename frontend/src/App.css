@@ -1,0 +1,52 @@
+.shop { width: min(90%, 1280px); margin: auto }
+.brand, header, .primary, .row { display: flex; align-items: center }
+.brand { float: left; height: 96px; gap: 12px; font: bold 25px var(--font-serif); letter-spacing: -.8px }
+header { min-height: 96px; justify-content: flex-end; gap: 22px; font-weight: 600 }
+header button, header a:not(.primary) { padding: 10px 0 }
+header button:hover, header a:hover { text-decoration: underline }
+.primary { background: #234e40; color: white; justify-content: center; padding: 12px 26px; border-radius: 10px; font-weight: 600 }
+.primary:hover { background: #163c30 }
+.primary:disabled { color: white; opacity: .7; cursor: wait }
+main { clear: both; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6%; padding: 16px 0 48px; min-height: calc(100svh - 96px) }
+.scene { background: #efdfc9 url('./assets/lounge.svg') center / cover; border-radius: 30px; height: clamp(570px, 76vh, 790px) }
+.shop-layout { clear: both; display: flow-root }
+.owner-menu { display: flex; flex-direction: column; gap: 4px; margin-top: 20px; font-weight: 600 }
+.owner-menu a { padding: 12px 14px; border-radius: 10px }
+.owner-menu a[aria-current="page"], .owner-menu a:hover, .owner-menu a:focus-visible { background: #234e40; color: white }
+@media (min-width: 801px) {
+  .shop:has(.owner-menu) { width: auto; margin-inline: clamp(16px, 2vw, 36px) }
+  .owner-menu { position: sticky; top: 16px; align-self: start; max-height: calc(100svh - 32px); overflow-y: auto }
+  .shop-layout:has(.owner-menu) { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: clamp(16px, 2vw, 36px) }
+}
+.eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: bold }
+form { width: min(100%, 420px); margin: auto }
+label, .row { display: block; font-weight: 600; margin: 20px 0 7px; font-size: 15px }
+.row { display: flex; justify-content: space-between }
+.row label { margin: 0 }
+.row a, .recovery button[type=button] { font-size: 14px; font-weight: normal; text-decoration: underline; text-underline-offset: 3px }
+.recovery { min-width: 0; overflow-wrap: anywhere }
+.recovery .eyebrow { color: #53665a }
+.recovery input[name=otpCode] { letter-spacing: .35em }
+form [role=status] { position: static; transform: none; white-space: normal; box-shadow: none }
+input { background: white; width: 100%; padding: 0 16px; height: 52px; border: 1px solid #d5d7ce; border-radius: 10px; color: inherit }
+.password { position: relative }
+.password input { padding-right: 54px }
+.password button { position: absolute; right: 0; width: 52px; height: 100%; color: #53665a; padding-top: 5px }
+form .primary { margin-top: 26px; width: 100%; height: 52px }
+small { display: block; text-align: center; color: #636963; margin-top: 12px }
+[role=alert] { border-radius: 9px; padding: 12px 16px; color: #942c1d; background: #fbe6df }
+[role=status] { position: fixed; top: 22px; left: 50%; transform: translateX(-50%); background: #204e3d; color: white; padding: 14px 24px; border-radius: 12px; white-space: nowrap; box-shadow: 0 6px 24px #122e2826 }
+@media (max-width: 800px) {
+  .brand { font-size: 20px; gap: 6px; height: 76px }
+  .brand svg { width: 28px }
+  header { min-height: 76px; font-size: 14px; gap: 10px; flex-wrap: wrap }
+  header span { overflow-wrap: anywhere }
+  header .primary { padding: 10px 14px }
+  main { display: block; min-height: auto }
+  .login .scene { display: none }
+  form { padding-top: 4vh }
+  .scene { height: auto; aspect-ratio: 1.1; background-position: center 68% }
+}
+@media (max-width: 480px) {
+  header:has(span) { clear: both; justify-content: space-between; min-height: 44px }
+}

@@ -1,0 +1,80 @@
+.products { display: block; padding-top: 32px }
+.product-title, .product-actions { display: flex; align-items: center; gap: 18px }
+.product-title { justify-content: space-between; flex-wrap: wrap; margin-bottom: 28px }
+.product-title h1 { font-size: clamp(32px, 4vw, 46px) }
+.products [role=status] { position: static; transform: none; white-space: normal; box-shadow: none }
+.product-table, .products form { background: white; border: 1px solid #dedfd7; border-radius: 18px }
+.product-table { overflow: auto; max-height: 70vh }
+.products table { border-spacing: 0; font-size: 14px; text-align: left; width: 100% }
+.products th, .products td { padding: 14px 16px; border-bottom: 1px solid #efeee8 }
+.products th { position: sticky; top: 0; background: #edf1eb; white-space: nowrap; z-index: 1 }
+.products td { min-width: 120px; max-width: 300px; overflow-wrap: anywhere }
+.products td:nth-child(7) { min-width: 240px; white-space: pre-wrap }
+.products td:last-child, .products th:last-child { position: sticky; right: 0; box-shadow: -4px 0 8px #203c320b }
+.products td:last-child { background: white }
+.products th:last-child { z-index: 2 }
+.products img { display: block; width: 80px; height: 68px; object-fit: cover; border-radius: 9px }
+.products td span { display: inline-block; white-space: nowrap; padding: 5px 10px; border-radius: 16px; background: #e4f1e6 }
+.products .INACTIVE { color: #824421; background: #faebdc }
+.hide-product { width: min(440px, 92vw); border: 0; border-radius: 18px; padding: 28px; color: inherit; background: #fcfaf6 }
+.hide-product::backdrop { background: #10271e80 }
+.hide-product h2 { margin: 0; font-size: 26px }
+.hide-product p { overflow-wrap: anywhere; line-height: 1.65 }
+.hide-product strong { color: #203c32 }
+.product-actions { justify-content: flex-end; white-space: nowrap; font-weight: 600 }
+.product-actions button:not(.primary):hover { text-decoration: underline }
+.products form { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 24px }
+.products select { display: block; margin-top: 7px; width: 100%; padding: 12px; font: inherit; font-weight: 400; color: inherit; background: white; border: 1px solid #d5d7ce; border-radius: 10px }
+.catalog-tabs { display: flex; gap: 24px; margin-bottom: 24px; border-bottom: 1px solid #dedfd7 }
+.catalog-tabs button { padding: 12px 0; border-bottom: 3px solid transparent }
+.catalog-tabs [aria-pressed=true] { border-color: currentColor; font-weight: 700 }
+.products .catalog-form { grid-template-columns: 1fr auto; align-items: end; margin-bottom: 24px }
+.products .catalog-delete { color: #a33929 }
+.products label { margin: 0 }
+.products input, .products textarea { margin-top: 7px; font-weight: 400 }
+.products input:read-only { background: #efeee8 }
+.products textarea { display: block; width: 100%; min-height: 100px; padding: 12px 16px; border: 1px solid #d5d7ce; border-radius: 10px; color: inherit; resize: vertical }
+.products .wide { grid-column: 1 / -1 }
+.products form .primary { margin: 0; width: auto }
+.product-options { min-width: 0; margin: 0; padding: 16px; border: 1px solid #d5d7ce; border-radius: 12px }
+.product-options legend { padding: 0 6px; font-weight: 600 }
+.product-options p { margin: 0 0 12px; font-size: 14px }
+.option-line, .color-line { display: flex; align-items: center; gap: 14px; margin-bottom: 12px }
+.option-line input { max-width: 420px; margin: 0; min-width: 0 }
+.color-line { display: grid; grid-template-columns: 1fr 2fr 100px auto }
+.color-line label { min-width: 0 }
+.image-source { min-width: 0; display: flex; flex-wrap: wrap; align-items: end; gap: 8px }
+.image-source > :first-child { flex: 1 1 180px; min-width: 0 }
+.image-source .pick-image { position: relative; display: grid; place-items: center; padding: 0 14px; height: 52px; background: #edf1eb; border: 1px solid #b3c7b8; border-radius: 10px; cursor: pointer }
+.pick-image:hover { background: #dceade }
+.pick-image:focus-within { outline: 3px solid #bc733e }
+.pick-image input { position: absolute; inset: 0; opacity: 0; cursor: pointer; margin: 0 }
+.file-choice strong { display: block; overflow-wrap: anywhere; font-size: 14px }
+.product-options .image-source .file-choice button:enabled { color: #234e40; padding: 4px 0; text-decoration: underline }
+.color-line img { width: 96px; height: 78px; object-fit: contain; border-radius: 8px; background: #fcfaf6 }
+.color-line span { font-size: 13px }
+.preview-error, .product-options button:not(.add-option):enabled { color: #942c1d }
+.product-options button { padding: 8px; font-weight: 600 }
+.product-options button:enabled:hover { text-decoration: underline }
+.add-option { border-radius: 8px; background: #edf1eb }
+.room-choices { display: flex; flex-wrap: wrap; gap: 10px }
+.room-choices label { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid #d5d7ce; border-radius: 10px; cursor: pointer; overflow-wrap: anywhere }
+.room-choices label:has(:checked) { background: #edf1eb; border-color: #234e40 }
+.room-choices input { width: 18px; height: 18px; margin: 0; accent-color: #234e40; flex-shrink: 0 }
+.product-filters { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr auto; align-items: end; gap: 14px; margin-bottom: 18px }
+.product-filters label { min-width: 0 }
+.product-filters select, .product-filters button { height: 52px }
+.product-filters button { font-weight: 600; text-decoration: underline }
+.product-filters span { grid-column: 1 / -1; color: #53665a; font-size: 14px }
+@media (max-width: 1050px) {
+  .product-filters { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (max-width: 580px) {
+  .product-filters { grid-template-columns: 1fr; gap: 8px }
+}
+@media (max-width: 800px) {
+  .color-line { grid-template-columns: 1fr auto; border-bottom: 1px solid #dedfd7; padding-bottom: 12px }
+  .color-line > label, .color-line .image-source { grid-column: 1 / -1 }
+  .products form, .products .catalog-form { grid-template-columns: 1fr; padding: 16px }
+  .products td:last-child, .products th:last-child { position: static }
+}
